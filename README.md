@@ -24,6 +24,11 @@ Device ROMs: Nokia 5800 XpressMusic and N97.
 - The game crashes when using the level 2 power.
   This also happens in the unmodified version.
 
+## Fixed issues
+- Crash when using the level 2 power: fixed in the latest version of EKA2L1.
+
+- Crash after the Doc Ock level during continuous campaign play: fixed in the SIS package provided by Yeatse. 
+
 ## Real devices
 Intended to be useful on phones with physical keys, such as the
 Nokia N97. Not tested on real hardware yet. :c 
